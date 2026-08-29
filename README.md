@@ -91,6 +91,8 @@ I design causal analyses that survive scrutiny and build the production systems 
     <a href="https://experimentation-platform-two.vercel.app"><strong>Live App</strong></a>
     &nbsp;&nbsp;
     <a href="https://delio-portfolio-nine.vercel.app/projects/experimentation-platform"><strong>Case Study</strong></a>
+    &nbsp;&nbsp;
+    <a href="https://github.com/datawithdelio/experimentation-platform-showcase"><strong>Code</strong></a>
   </p>
 </td>
 </tr>
@@ -123,6 +125,8 @@ I design causal analyses that survive scrutiny and build the production systems 
     <a href="https://frontend-ashen-seven-84.vercel.app"><strong>Live App</strong></a>
     &nbsp;&nbsp;
     <a href="https://delio-portfolio-nine.vercel.app/projects/matchai"><strong>Case Study</strong></a>
+    &nbsp;&nbsp;
+    <a href="https://github.com/datawithdelio/matchai-v1-showcase"><strong>Code</strong></a>
   </p>
 </td>
 </tr>
