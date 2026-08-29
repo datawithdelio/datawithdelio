@@ -1,188 +1,185 @@
-
-<p align="center">
-  <a href="https://delio-portfolio-nine.vercel.app"><strong>🌐 VIEW MY PORTFOLIO</strong></a>
-</p>
-
 <div align="center">
 
 # Delio Rincon
 
-### Data Scientist & Software Engineer
+### Causal Inference | Experimentation | Data-Intensive Systems
 
-**Causal Inference · Experimentation · Data-Intensive Systems · TDD**
+I design causal analyses that survive scrutiny and build the production systems that make them reliable.
 
-I build statistically rigorous analyses and the production systems that make them reliable.
+<p>
+  <a href="https://delio-portfolio-nine.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-238636?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
+  </a>
+  <a href="https://www.linkedin.com/in/delio-rincon-4902b432a">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-1f6feb?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:delioprofessional@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-30363d?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+</p>
 
-[![Python](https://img.shields.io/badge/Python-Data%20Science-informational?logo=python)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-APIs-informational?logo=fastapi)](https://fastapi.tiangolo.com/)
-[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-System%20of%20Record-informational?logo=postgresql)](https://www.postgresql.org/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-Engineering-informational?logo=typescript)](https://www.typescriptlang.org/)
-[![Next.js](https://img.shields.io/badge/Next.js-Frontend-informational?logo=nextdotjs)](https://nextjs.org/)
+![Causal Inference](https://img.shields.io/badge/Causal_Inference-0d1117?style=flat-square&logoColor=58a6ff)
+![Experimentation](https://img.shields.io/badge/Experimentation-0d1117?style=flat-square&logoColor=58a6ff)
+![Backend Engineering](https://img.shields.io/badge/Backend_Engineering-0d1117?style=flat-square&logoColor=58a6ff)
+![System Design](https://img.shields.io/badge/System_Design-0d1117?style=flat-square&logoColor=58a6ff)
+![TDD](https://img.shields.io/badge/TDD-0d1117?style=flat-square&logoColor=58a6ff)
 
 </div>
 
 ---
 
-## What I Build
+## Featured Systems
 
-I work across two connected areas:
+<table>
+<tr>
+<td width="46%">
+  <a href="https://incrementality-lift-suite.vercel.app">
+    <img
+      src="https://delio-portfolio-nine.vercel.app/projects/incrementality/hero.png"
+      alt="Incrementality and Lift Suite causal analysis interface"
+      width="100%"
+    >
+  </a>
+</td>
+<td width="54%" valign="top">
+  <h3>Incrementality & Lift Suite</h3>
+  <p>
+    Production-oriented causal measurement platform for estimating incremental impact with experimental and observational methods.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=58a6ff" alt="Python">
+    <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=58a6ff" alt="FastAPI">
+    <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=58a6ff" alt="PostgreSQL">
+    <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+    <img src="https://img.shields.io/badge/Workers-0d1117?style=flat-square&logoColor=58a6ff" alt="Background workers">
+  </p>
+  <p>
+    <a href="https://incrementality-lift-suite.vercel.app"><strong>Live App</strong></a>
+    &nbsp;&nbsp;
+    <a href="https://delio-portfolio-nine.vercel.app/projects/incrementality"><strong>Case Study</strong></a>
+    &nbsp;&nbsp;
+    <a href="https://github.com/datawithdelio/incrementality-lift-suite"><strong>Code</strong></a>
+  </p>
+</td>
+</tr>
+</table>
 
-**Data Science / Causal Inference** — turning business questions into defensible causal estimates through identification, estimation, diagnostics, refutation, and sensitivity analysis.
+<table>
+<tr>
+<td width="46%">
+  <a href="https://experimentation-platform-two.vercel.app">
+    <img
+      src="https://delio-portfolio-nine.vercel.app/projects/experimentation-platform/program-overview.png"
+      alt="EvidenceFlow experimentation program workspace"
+      width="100%"
+    >
+  </a>
+</td>
+<td width="54%" valign="top">
+  <h3>Experimentation Platform</h3>
+  <p>
+    Experimentation infrastructure for dataset ingestion, durable causal analysis, diagnostics, reproducibility, and decision-ready reporting.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=58a6ff" alt="Python">
+    <img src="https://img.shields.io/badge/FastAPI-0d1117?style=flat-square&logo=fastapi&logoColor=58a6ff" alt="FastAPI">
+    <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=58a6ff" alt="PostgreSQL">
+    <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+    <img src="https://img.shields.io/badge/Docker-0d1117?style=flat-square&logo=docker&logoColor=58a6ff" alt="Docker">
+  </p>
+  <p>
+    <a href="https://experimentation-platform-two.vercel.app"><strong>Live App</strong></a>
+    &nbsp;&nbsp;
+    <a href="https://delio-portfolio-nine.vercel.app/projects/experimentation-platform"><strong>Case Study</strong></a>
+  </p>
+</td>
+</tr>
+</table>
 
-**Software Engineering / Data-Intensive Systems** — building reliable APIs, durable workflows, transactional systems, asynchronous workers, and testable production infrastructure.
-
-```text
-Business Question
-      │
-      ▼
-Causal Design ──► Estimation ──► Diagnostics ──► Decision
-      │
-      └───────────────────────────────────────────┐
-                                                  ▼
-                                     Production System
-                                     APIs · Jobs · Workers
-                                     Postgres · Recovery
-                                     Observability · Tests
-```
-
----
-
-## Causal Inference & Experimentation
-
-### Methods
-
-`A/B Testing` · `Difference-in-Differences` · `Synthetic Control` · `Matching` · `Propensity Scores` · `IPW` · `Doubly Robust Estimation` · `DML` · `Instrumental Variables` · `RDD` · `CATE` · `MMM`
-
-### Identification & Causal Reasoning
-
-`Estimands` · `Potential Outcomes` · `DAGs` · `Backdoor Identification` · `Exchangeability` · `Positivity` · `Consistency` · `SUTVA`
-
-### Diagnostics & Robustness
-
-`Overlap` · `Covariate Balance` · `Effective Sample Size` · `Pre-Trends` · `Placebo Tests` · `Permutation Tests` · `Refutation` · `Sensitivity Analysis`
-
----
-
-## Data-Intensive Systems
-
-### Sync / Async Architecture
-
-`Synchronous Request Paths` · `Asynchronous Processing` · `Background Workers` · `Durable Jobs` · `Service / Repository Architecture`
-
-### Transactions & Concurrency
-
-`Atomic Transactions` · `Transaction Boundaries` · `Concurrency Control` · `Database Constraints` · `FOR UPDATE SKIP LOCKED` · `Atomic State Transitions`
-
-### Reliable Distributed Work
-
-`Transactional Outbox` · `Worker Leases` · `At-Least-Once Processing` · `Idempotency` · `Replay-Safe Processing` · `Retries` · `Exponential Backoff` · `Stale-Job Recovery`
-
-### Data Architecture
-
-`PostgreSQL System of Record` · `Object Storage` · `Data Lineage` · `Immutable Snapshots` · `Derived Data` · `Rebuildable Projections`
-
-### Production Reliability
-
-`Failure Recovery` · `Observability` · `Metrics` · `Health Checks` · `Auditability` · `Backpressure` · `WebSockets`
-
----
-
-## Testing & Engineering Quality
-
-I treat testing as part of architecture, not as a final step.
-
-`TDD` · `Unit Tests` · `Integration Tests` · `API Tests` · `Concurrency Tests` · `End-to-End Tests` · `Pytest` · `Vitest` · `Playwright`
-
----
-
-## Featured Work
-
-### [Incrementality & Lift Suite](https://github.com/datawithdelio/incrementality-lift-suite)
-
-**Causal inference + experimentation + production engineering**
-
-A production-oriented platform for estimating incremental business impact using experimental and observational causal methods.
-
-`A/B` · `DiD` · `Synthetic Control` · `Matching` · `IPW` · `DR` · `DML` · `RDD` · `IV` · `MMM`
-
-`Python` · `FastAPI` · `PostgreSQL` · `React` · `Workers` · `Durable Jobs` · `Data Lineage`
-
----
-
-### [Experimentation Platform](https://github.com/datawithdelio/experimentation-platform)
-
-**Experimentation infrastructure + statistical analysis**
-
-A system for causal estimation, persistent analyses, background execution, diagnostics, and reproducible results.
-
-`FastAPI` · `PostgreSQL` · `Background Workers` · `Durable State` · `Retry Recovery` · `TDD`
-
----
-
-### [MatchAI](https://github.com/datawithdelio/matchai-v1)
-
-**Full-stack software engineering + DDIA-style system design**
-
-A marketplace system built around transactional correctness, reliable asynchronous processing, concurrency-safe workflows, and event delivery.
-
-`Next.js` · `Express` · `PostgreSQL` · `Prisma` · `Transactional Outbox` · `Worker Leases` · `Idempotency` · `WebSockets`
+<table>
+<tr>
+<td width="46%">
+  <a href="https://frontend-ashen-seven-84.vercel.app">
+    <img
+      src="https://delio-portfolio-nine.vercel.app/projects/matchai/project-brief.png"
+      alt="MatchAI marketplace project workspace"
+      width="100%"
+    >
+  </a>
+</td>
+<td width="54%" valign="top">
+  <h3>MatchAI</h3>
+  <p>
+    Transactional marketplace built around reliable asynchronous processing, concurrency-safe workflows, and real-time collaboration.
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/TypeScript-0d1117?style=flat-square&logo=typescript&logoColor=58a6ff" alt="TypeScript">
+    <img src="https://img.shields.io/badge/Next.js-0d1117?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js">
+    <img src="https://img.shields.io/badge/Express-0d1117?style=flat-square&logo=express&logoColor=white" alt="Express">
+    <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=58a6ff" alt="PostgreSQL">
+    <img src="https://img.shields.io/badge/Prisma-0d1117?style=flat-square&logo=prisma&logoColor=white" alt="Prisma">
+  </p>
+  <p>
+    <a href="https://frontend-ashen-seven-84.vercel.app"><strong>Live App</strong></a>
+    &nbsp;&nbsp;
+    <a href="https://delio-portfolio-nine.vercel.app/projects/matchai"><strong>Case Study</strong></a>
+  </p>
+</td>
+</tr>
+</table>
 
 ---
 
-## Architecture Principles I Care About
+## What I Work On
 
-```text
-                         USER / CLIENT
-                              │
-                              ▼
-                    ┌───────────────────┐
-                    │ Synchronous API   │
-                    └─────────┬─────────┘
-                              │
-                              ▼
-                    ┌───────────────────┐
-                    │    PostgreSQL     │
-                    │ System of Record  │
-                    └─────────┬─────────┘
-                              │
-                   ┌──────────┴──────────┐
-                   ▼                     ▼
-             Durable Job            Outbox Event
-                   │                     │
-                   └──────────┬──────────┘
-                              ▼
-                    ┌───────────────────┐
-                    │ Async Workers     │
-                    └─────────┬─────────┘
-                              │
-                 ┌────────────┼────────────┐
-                 ▼            ▼            ▼
-             Analysis     Projections    Reports
-                 │            │            │
-                 └────────────┼────────────┘
-                              ▼
-                 Idempotency · Retries
-                 Recovery · Observability
-```
+| Causal inference | Data-intensive systems | Engineering quality |
+|---|---|---|
+| A/B testing, DiD, synthetic control, matching, IPW, AIPW, DML | Durable jobs, background workers, transactional outbox, idempotency, concurrency | TDD, integration testing, failure recovery, observability, CI/CD |
+| Estimands, identification, diagnostics, placebo tests, sensitivity analysis | FastAPI, Express, Next.js, PostgreSQL, object storage, WebSockets | Pytest, Vitest, Playwright, Docker, GitHub Actions |
 
 ---
 
-## Technical Stack
+## Architecture
 
-| Area | Tools |
-|---|---|
-| **Languages** | Python, TypeScript, JavaScript, SQL |
-| **Backend** | FastAPI, Express, Node.js |
-| **Frontend** | React, Next.js |
-| **Data** | PostgreSQL, Prisma, Object Storage |
-| **Causal / ML** | pandas, NumPy, scikit-learn, EconML, DoWhy |
-| **Testing** | Pytest, Vitest, Playwright |
-| **Engineering** | Git, GitHub Actions, Docker |
+<a href="https://github.com/datawithdelio/incrementality-lift-suite/tree/main/docs/architecture">
+  <img
+    src="https://raw.githubusercontent.com/datawithdelio/incrementality-lift-suite/main/docs/architecture/01-high-level-architecture.svg"
+    alt="Incrementality and Lift Suite high-level system architecture"
+    width="100%"
+  >
+</a>
+
+This architecture demonstrates the path from frontend requests and durable PostgreSQL jobs through background causal analysis, result persistence, reporting, and operational health checks.
+
+<p align="center">
+  <a href="https://github.com/datawithdelio/incrementality-lift-suite/tree/main/docs/architecture">
+    <strong>Explore the architecture diagrams and editable Mermaid sources</strong>
+  </a>
+</p>
+
+---
+
+## Core Technologies
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=58a6ff" alt="Python">
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=58a6ff" alt="TypeScript">
+  <img src="https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=58a6ff" alt="FastAPI">
+  <img src="https://img.shields.io/badge/Next.js-0d1117?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=58a6ff" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=58a6ff" alt="Docker">
+</p>
 
 ---
 
 <div align="center">
 
-### Building causal analyses that survive scrutiny — and systems that survive failure.
+### Building trustworthy causal evidence and the systems that deliver it.
+
+<a href="https://delio-portfolio-nine.vercel.app">Portfolio</a>
+&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/delio-rincon-4902b432a">LinkedIn</a>
+&nbsp;&nbsp;
+<a href="mailto:delioprofessional@gmail.com">Email</a>
 
 </div>
